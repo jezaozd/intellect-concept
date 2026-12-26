@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#f3f4f6">
+<title>INTELLECT — «Чернила», концепт</title>
+<meta name="description" content="Виктория Миносян и её марка INTELLECT: психология стиля в семи чернильных пятнах.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%2314161c' d='M16 8c2-3 5-5 9-5 4 1 5 5 3 9-1 3 1 4 1 7-1 4-5 3-7 6-1 3-3 5-6 5s-5-2-6-5c-2-3-6-2-7-6 0-3 2-4 1-7C2 8 3 4 7 3c4 0 7 2 9 5z'/%3E%3C/svg%3E">
+<link rel="preload" as="font" type="font/woff2" href="fonts/old-standard-tt-latin.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="fonts/onest-cyrillic.woff2" crossorigin>
+<link rel="stylesheet" href="fonts.css">
+<link rel="preload" as="image" href="img/noise.webp">
+<link rel="preload" as="image" href="img/cover.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="sheet" aria-hidden="true"></canvas>
+
+<main id="test" aria-live="polite">
+
+  <section class="plate" data-k="cover">
+    <img class="still" src="img/cover.webp" alt="Виктория Миносян в чёрном пальто с высоким воротником и крупной серьгой">
+    <div class="cap">
+      <h1>INTELLECT</h1>
+      <p>Виктория Миносян. <br>Психология стиля в&nbsp;семи пятнах.</p>
+      <div class="bar">
+        <a class="half" href="https://www.wildberries.ru/brands/311513307-intellect-brand" target="_blank" rel="noopener">Купить на Wildberries</a>
+        <button class="half main" data-do="next">Начать тест</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="plate" data-k="hat">
+    <img class="still" data-src="img/hat.webp" alt="Виктория в чёрной шляпе и чёрном жакете с широкими плечами">
+    <div class="ask"><h2>Что вы видите?</h2><div class="bar"><button class="half" data-say="летучую мышь">Летучую мышь</button><button class="half" data-say="двух ворон">Двух ворон</button></div></div>
+    <div class="cap">
+      <h2>Это шляпа и&nbsp;плечи</h2>
+      <p>Чёрный жакет занимает ровно столько места, сколько хочет.</p>
+      <div class="bar"><a class="half" href="https://ig.me/m/intellect__brand" target="_blank" rel="noopener">Спросить про образ</a><button class="half main" data-do="next">Дальше, 1 из 7</button></div>
+    </div>
+  </section>
+
+  <section class="plate" data-k="wine">
+    <img class="still" data-src="img/wine.webp" alt="Виктория в винном жакете, волосы разлетаются от ветра">
+    <div class="ask"><h2>А теперь?</h2><div class="bar"><button class="half" data-say="пламя">Пламя</button><button class="half" data-say="кораллы">Кораллы</button></div></div>
+    <div class="cap">
+      <h2>Это винный жакет</h2>
+      <p>Укладку делал ветер. Ему удалось.</p>
+      <div class="bar"><a class="half" href="https://ig.me/m/intellect__brand" target="_blank" rel="noopener">Спросить про образ</a><button class="half main" data-do="next">Дальше, 2 из 7</button></div>
+    </div>
+  </section>
+
+  <section class="plate" data-k="green">
+    <img class="still" data-src="img/green.webp" alt="Виктория в тёмно-зелёном платье с сумкой из пёстрого меха">
+    <div class="ask"><h2>И здесь?</h2><div class="bar"><button class="half" data-say="листья">Листья</button><button class="half" data-say="жука">Жука</button></div></div>
+    <div class="cap">
+      <h2>Это платье-трансформер</h2>
+      <p>Вырез носят спереди или на&nbsp;спине. 3&nbsp;111&nbsp;₽</p>
+      <div class="bar"><a class="half" href="https://www.wildberries.ru/catalog/493981278/detail.aspx" target="_blank" rel="noopener">Платье на Wildberries</a><button class="half main" data-do="next">Дальше, 3 из 7</button></div>
+    </div>
+  </section>
+
+  <section class="plate" data-k="terra">
+    <img class="still" data-src="img/terra.webp" alt="Виктория смеётся, сидя в терракотовом платье и жёлтых босоножках">
+    <div class="ask"><h2>Что это?</h2><div class="bar"><button class="half" data-say="лису">Лису</button><button class="half" data-say="закат">Закат</button></div></div>
+    <div class="cap">
+      <h2>Это жёлтые туфли</h2>
+      <p>Они спорят с&nbsp;платьем. Выигрывают оба.</p>
+      <div class="bar"><a class="half" href="https://ig.me/m/intellect__brand" target="_blank" rel="noopener">Спросить про образ</a><button class="half main" data-do="next">Дальше, 4 из 7</button></div>
+    </div>
+  </section>
+
+  <section class="plate" data-k="pink">
+    <img class="still" data-src="img/pink.webp" alt="Розовый льняной костюм с кантом и замшевая сумка">
+    <div class="ask"><h2>А вот это?</h2><div class="bar"><button class="half" data-say="пион">Пион</button><button class="half" data-say="фламинго">Фламинго</button></div></div>
+    <div class="cap">
+      <h2>Это пижама, в&nbsp;которой выходят из&nbsp;дома</h2>
+      <p>И не торопятся возвращаться.</p>
+      <div class="bar"><a class="half" href="https://ig.me/m/intellect__brand" target="_blank" rel="noopener">Спросить про образ</a><button class="half main" data-do="next">Дальше, 5 из 7</button></div>
+    </div>
+  </section>
+
+  <section class="plate" data-k="think">
+    <img class="still" data-src="img/think.webp" alt="Виктория сидит в чёрном костюме, подперев подбородок рукой">
+    <div class="ask"><h2>Подумайте</h2><div class="bar"><button class="half" data-say="гору">Гору</button><button class="half" data-say="медведя">Медведя</button></div></div>
+    <div class="cap">
+      <h2>Это поза мыслителя</h2>
+      <p>Думать удобнее в&nbsp;широких брюках.</p>
+      <div class="bar"><a class="half" href="https://www.wildberries.ru/catalog/2258320827/detail.aspx" target="_blank" rel="noopener">Костюм с палаццо, 4&nbsp;653&nbsp;₽</a><button class="half main" data-do="next">Дальше, 6 из 7</button></div>
+    </div>
+  </section>
+
+  <section class="plate" data-k="blue">
+    <img class="still" data-src="img/blue.webp" alt="Чёрно-белый портрет Виктории крупным планом">
+    <div class="ask"><h2>Последнее</h2><div class="bar"><button class="half" data-say="море">Море</button><button class="half" data-say="космос">Космос</button></div></div>
+    <div class="cap">
+      <h2>Это Виктория</h2>
+      <p>Потому что интеллект — это очень красиво.</p>
+      <div class="bar"><a class="half" href="https://www.instagram.com/viktoriyaminosyan_/" target="_blank" rel="noopener">Её Instagram</a><button class="half main" data-do="next">Дальше</button></div>
+    </div>
+  </section>
+
+  <section class="plate" data-k="mine">
+    <div class="ask draw">
+      <h2>Теперь ваше пятно</h2>
+      <p>Капните чернил на&nbsp;половину листа и&nbsp;сложите&nbsp;его.</p>
+      <div class="inks" role="radiogroup" aria-label="Цвет чернил">
+        <button role="radio" aria-checked="true" aria-label="Чёрные" data-ink="#15171d" style="--i:#15171d"></button>
+        <button role="radio" aria-checked="false" aria-label="Ультрамарин" data-ink="#1f35d8" style="--i:#1f35d8"></button>
+        <button role="radio" aria-checked="false" aria-label="Розовые" data-ink="#e23fb0" style="--i:#e23fb0"></button>
+        <button role="radio" aria-checked="false" aria-label="Зелёные" data-ink="#0d5a41" style="--i:#0d5a41"></button>
+        <button role="radio" aria-checked="false" aria-label="Жёлтые" data-ink="#e8bd00" style="--i:#e8bd00"></button>
+      </div>
+      <div class="bar"><button class="half" data-do="wipe">Стереть</button><button class="half main" data-do="fold">Сложить лист</button></div>
+    </div>
+    <div class="cap onpaper">
+      <h2>Второго такого нет</h2>
+      <div class="bar"><button class="half" data-do="save">Сохранить картинку</button><button class="half main" data-do="next">Узнать результат</button></div>
+      <button class="plain" data-do="again">Капнуть заново</button>
+    </div>
+  </section>
+
+  <section class="plate" data-k="end">
+    <img class="still" data-src="img/end.webp" alt="Портрет Виктории: чёрный жакет, золотая серьга с чёрным камнем">
+    <div class="cap">
+      <h2>Заключение: вкус в&nbsp;норме</h2>
+      <p id="seen">Остальное подберёт Виктория.</p>
+      <div class="bar"><a class="half" href="https://ig.me/m/intellect__brand" target="_blank" rel="noopener">Написать в Direct</a><a class="half main" href="https://www.wildberries.ru/brands/311513307-intellect-brand" target="_blank" rel="noopener">Купить на Wildberries</a></div>
+      <p class="links"><a href="https://www.instagram.com/intellect__brand/" target="_blank" rel="noopener">@intellect__brand</a><a href="https://www.instagram.com/viktoriyaminosyan_/" target="_blank" rel="noopener">@viktoriyaminosyan_</a><button class="plain" data-do="restart">Ещё раз</button></p>
+      <p class="fine">Концепт сайта, не официальный. Фото из Instagram Виктории Миносян, часть вещей из личного архива. Цены на 24 декабря 2026.</p>
+    </div>
+  </section>
+</main>
+
+<button id="back" aria-label="Назад" data-do="back"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 5 7.5 12l7 7"/></svg></button>
+
+<script src="ink.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
