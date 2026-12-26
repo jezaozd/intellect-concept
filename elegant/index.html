@@ -4,54 +4,50 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#f3f1ed">
+<meta name="theme-color" content="#a3a3a3">
 <title>INTELLECT — Виктория Миносян, концепт</title>
-<meta name="description" content="Женская одежда INTELLECT. Потому что интеллект — это очень красиво.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M9 4h14v2.5h-5.5v19H23V28H9v-2.500h5.500v-19H9z' fill='%2317140f'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="fonts.css">
-<link rel="stylesheet" href="style.css">
+<meta name="description" content="Женская одежда INTELLECT и личный стилист Виктория Миносян.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%239a9b9a'/%3E%3Cpath d='M11 6h10v1.500h-4v17h4V26H11v-1.500h4v-17h-4z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preload" as="image" href="img/her.webp">
+<link rel="stylesheet" href="fonts.css?v=2">
+<link rel="stylesheet" href="style.css?v=2">
 </head>
-<body>
+<body data-page="home">
 <header>
-  <a class="logo" href="#home">INTELLECT</a>
-  <nav aria-label="Разделы"><a href="#home">Виктория</a><a href="#things">Вещи</a><a href="#stylist">Стилист</a></nav>
+  <a class="brand" href="#home"><b>INTELLECT</b><i>Виктория Миносян</i></a>
+  <nav aria-label="Разделы"><a href="#things">Вещи</a><a href="#stylist">Стилист</a></nav>
 </header>
 
 <main>
-  <section class="page" id="home">
-    <figure><img src="img/home.webp" alt="Виктория Миносян в белом удлинённом жакете"></figure>
-    <div class="text">
-      <h1>Потому что интеллект&nbsp;— это очень красиво</h1>
-      <p>Женская одежда Виктории Миносян. Она&nbsp;же ваш личный <a class="in" href="#stylist">стилист</a>.</p>
-      <div class="acts"><a class="btn" href="#things">Смотреть вещи</a><a class="link" href="https://www.wildberries.ru/brands/311513307-intellect-brand" target="_blank" rel="noopener">Wildberries</a></div>
-    </div>
+  <section class="page" data-page="home">
+    <img class="wall" src="img/studio.webp" alt="">
+    <h1>INTELLECT</h1>
+    <img class="her" src="img/her.webp" width="971" height="1639" alt="Виктория Миносян в белом удлинённом жакете">
+    <p class="cover">Потому что интеллект&nbsp;— это очень красиво</p>
+    <p class="who">Женская одежда и&nbsp;личный стилист</p>
+    <div class="bar"><span class="note">Концепт, не официальный сайт</span><a href="#stylist">Личный стилист</a><a class="main" href="#things">Смотреть вещи</a></div>
   </section>
 
-  <section class="page" id="things">
-    <figure><img id="photo" src="img/w530901975.webp" alt="Вязаное платье, баклажан"></figure>
-    <div class="text">
-      <h2 class="sr">Вещи</h2>
-      <ol id="list"></ol>
-      <div class="now" aria-live="polite"><p id="name">Вязаное платье, баклажан</p><p id="price">3 233 ₽</p></div>
-      <div class="acts">
-        <a class="btn" id="buy" href="https://www.wildberries.ru/catalog/530901975/detail.aspx" target="_blank" rel="noopener">Купить на Wildberries</a>
-        <span class="arrows"><button data-step="-1" aria-label="Предыдущая вещь"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><button data-step="1" aria-label="Следующая вещь"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></span>
-      </div>
-      <p class="fine">Цены на 24 декабря 2026.</p>
-    </div>
+  <section class="page" data-page="things">
+    <img class="wall" src="img/floor.webp" alt="">
+    <h2 class="sr">Вещи INTELLECT</h2>
+    <div class="one"><img id="big" src="img/f530901975.webp" alt=""></div>
+    <button class="arrow prev" data-step="-1" aria-label="Предыдущая вещь"><svg viewBox="0 0 24 24"><path d="M15 4l-8 8 8 8"/></svg></button>
+    <button class="arrow next" data-step="1" aria-label="Следующая вещь"><svg viewBox="0 0 24 24"><path d="M9 4l8 8-8 8"/></svg></button>
+    <div class="tag" aria-live="polite"><p id="name"></p><p id="price"></p></div>
+    <ul id="line"></ul>
+    <div class="bar"><span class="note">Концепт, не официальный сайт. Цены на 24 декабря 2026</span><a href="https://www.wildberries.ru/brands/311513307-intellect-brand" target="_blank" rel="noopener">Весь бренд</a><a class="main" id="buy" target="_blank" rel="noopener">Купить на Wildberries</a></div>
   </section>
 
-  <section class="page" id="stylist">
-    <figure><img src="img/about.webp" alt="Портрет Виктории Миносян в чёрном жакете с крупной серьгой"></figure>
-    <div class="text">
+  <section class="page dark" data-page="stylist">
+    <img class="wall" src="img/chair.webp" alt="Виктория Миносян сидит в кресле, в чёрном жакете с широкими плечами">
+    <div class="say">
       <h2>Личный стилист</h2>
-      <p>Виктория Миносян едет с&nbsp;вами и&nbsp;помогает подобрать одежду.</p>
-      <p>Напишите ей: расскажите, что ищете, и&nbsp;договоритесь о&nbsp;встрече.</p>
-      <div class="acts"><a class="btn" href="https://ig.me/m/viktoriyaminosyan_" target="_blank" rel="noopener">Написать Виктории</a><a class="link" href="https://www.instagram.com/viktoriyaminosyan_/" target="_blank" rel="noopener">Instagram</a></div>
-      <p class="fine">Концепт сайта, не официальный. Фото из Instagram Виктории Миносян и карточек Wildberries.</p>
+      <p>Виктория Миносян едет с&nbsp;вами и&nbsp;помогает подобрать одежду. Напишите ей, что вы ищете.</p>
     </div>
+    <div class="bar"><span class="note">Концепт, не официальный сайт. Фото из Instagram Виктории Миносян и карточек Wildberries</span><a href="https://www.instagram.com/viktoriyaminosyan_/" target="_blank" rel="noopener">Instagram</a><a class="main" href="https://ig.me/m/viktoriyaminosyan_" target="_blank" rel="noopener">Написать Виктории</a></div>
   </section>
 </main>
-<script src="app.js"></script>
+<script src="app.js?v=2"></script>
 </body>
 </html>
